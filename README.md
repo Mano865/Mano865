@@ -54,10 +54,10 @@ Also built AgriSense, a Flutter and EfficientNet crop-disease app covering 39 cl
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Mano865&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;hide=prs,issues,contribs">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mano865&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;include_all_commits=true&amp;hide=prs,issues,contribs" height="180" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mano865&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;include_all_commits=true&amp;hide=prs,issues,contribs" alt="GitHub stats">
 </picture> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Mano865&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight&amp;langs_count=8">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mano865&amp;layout=compact&amp;hide_border=true&amp;theme=default&amp;langs_count=8" height="180" alt="Top languages">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mano865&amp;layout=compact&amp;hide_border=true&amp;theme=default&amp;langs_count=8" alt="Top languages">
 </picture>
 
 Open to AI/ML internships and collaboration. Reach me at [mahamedsaidmano123@gmail.com](mailto:mahamedsaidmano123@gmail.com) or on [LinkedIn](https://linkedin.com/in/mohamed-elhosiny-54a219322).
