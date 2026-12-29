@@ -1,63 +1,30 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-  <img src="banner-light.svg" alt="Mohamed Elhosiny, AI engineering student focused on NLP and generative AI" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banners/banner-dark.svg">
+  <img src="assets/banners/banner-light.svg" alt="Mohamed Elhosiny · AI engineering student in Egypt" width="100%">
 </picture>
 
-I'm an AI engineering student at New Ismailia National University (expected 2027). I build and fine-tune models in Python across language, vision, and audio, mostly in NLP and generative AI: transformer fine-tuning, text classification, and the evaluation work that shows whether a model actually improved.
+[![Portfolio](https://img.shields.io/badge/Portfolio-123648?style=flat-square)](https://mohamedelhosiny.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-elhosiny-54a219322) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mahamedsaidmano123@gmail.com)
 
-|  |  |
-| :-- | :-- |
-| **Studying** | B.Sc. AI Engineering, NINU · expected 2027 |
-| **Focus** | NLP · generative AI · deep learning |
-| **Working in** | Python · PyTorch · Hugging Face · scikit-learn |
-| **Based in** | Egypt |
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-elhosiny-54a219322) [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/ManoSaid555280) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/mano_elhosiny_) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@manosaid938) [![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@manosaid20) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mahamedsaidmano123@gmail.com)
+I study AI engineering at New Ismailia National University, with graduation expected in 2027. My main interest is **Arabic NLP and generative AI**. I also work with images and audio, where a good evaluation starts with deciding which patients, speakers or examples the model should never see during training.
 
 ## Selected work
 
-**[Brain Tumor Segmentation · U-Net + PSO](https://github.com/Mano865/Brain-Tumor-Segmentation-U-Net-PSO-)** · 2026<br>
-MRI tumor segmentation with CLAHE enhancement, bilateral filtering, and particle-swarm-tuned hyperparameters, scored on Dice and IoU.<br>
-<sub>`Python` · `U-Net` · `PSO`</sub>
+| Language & speech | Vision & classification |
+| :--- | :--- |
+| **[English → Egyptian Arabic](https://github.com/Mano865/english-egyptian-arabic-translation)**<br>Fine-tuning MarianMT on ArzEn sentence pairs and checking how well translations preserve dialect.<br>[Workflow](https://github.com/Mano865/english-egyptian-arabic-translation/tree/main/docs) · [Evaluation](https://github.com/Mano865/english-egyptian-arabic-translation/blob/main/docs/evaluation.md) | **[MRI segmentation](https://github.com/Mano865/brain-tumor-segmentation)**<br>Tracing tumor masks with U-Net and comparing predicted regions with reference masks using Dice and IoU.<br>[Workflow](https://github.com/Mano865/brain-tumor-segmentation/tree/main/docs) · [Evaluation](https://github.com/Mano865/brain-tumor-segmentation/blob/main/docs/evaluation.md) |
+| **[Audio deepfake detection](https://github.com/Mano865/audio-deepfake-detection)**<br>Combining acoustic features, three convolution widths and temporal attention to classify speech.<br>[Workflow](https://github.com/Mano865/audio-deepfake-detection/tree/main/docs) · [Evaluation](https://github.com/Mano865/audio-deepfake-detection/blob/main/docs/evaluation.md) | **[Visual similarity search](https://github.com/Mano865/image-similarity-recommender)**<br>Reusing CNN features to rank the nearest images by cosine similarity.<br>[Workflow](https://github.com/Mano865/image-similarity-recommender/tree/main/docs) · [Evaluation](https://github.com/Mano865/image-similarity-recommender/blob/main/docs/evaluation.md) |
+| **[Arabic question answering](https://github.com/Mano865/arabic-medical-chatbot)**<br>A DEPI Team 4 research prototype that adapts AraBART to Arabic medical questions.<br>[Workflow](https://github.com/Mano865/arabic-medical-chatbot/tree/main/docs) · [Evaluation](https://github.com/Mano865/arabic-medical-chatbot/blob/main/docs/evaluation.md) | **[SMS spam filtering](https://github.com/Mano865/sms-spam-detection-gwo)**<br>Searching LSTM depth and width with Grey Wolf Optimization.<br>[Workflow](https://github.com/Mano865/sms-spam-detection-gwo/tree/main/docs) · [Evaluation](https://github.com/Mano865/sms-spam-detection-gwo/blob/main/docs/evaluation.md) |
 
-**[Machine Translation · English to Egyptian Arabic](https://github.com/Mano865/Machine-Translation-)** · 2025<br>
-Fine-tuned the Helsinki-NLP opus-mt-en-ar transformer on the ArzEn parallel corpus, with preprocessing aimed at Egyptian Arabic dialect.<br>
-<sub>`Python` · `Hugging Face` · `Transformers`</sub>
+Also exploring [traffic forecasting with a GRU](https://github.com/Mano865/traffic-forecasting-gru) using windows of 24 observations.
 
-**[SMS Spam Detection · LSTM + Grey Wolf Optimizer](https://github.com/Mano865/Spam-OR-Ham)** · 2025<br>
-LSTM spam classifier with embedding size, learning rate, and hidden units tuned by a grey wolf optimizer, compared against baseline models.<br>
-<sub>`Python` · `LSTM` · `Metaheuristics`</sub>
+## Tools I use
 
-**[Audio Deepfake Detection](https://github.com/Mano865/Audio-Deep-Fake-Detection)** · 2025<br>
-Classification pipeline separating authentic speech from synthetic audio, built on short-time cepstral (LMDC) feature extraction.<br>
-<sub>`Python` · `Signal processing` · `Classification`</sub>
+**Modeling** · Python, PyTorch, TensorFlow, Hugging Face Transformers<br>
+**Data and evaluation** · pandas, scikit-learn, OpenCV, Librosa<br>
+**Applications** · TypeScript, Next.js, Flutter, Docker
 
-**Sentiment Analysis with Classical Machine Learning** · 2024<br>
-TF-IDF features with logistic regression, naive Bayes, and SVM, benchmarked on accuracy, precision, and recall.<br>
-<sub>`Python` · `TF-IDF` · `SVM`</sub>
+## GitHub activity
 
-Also built AgriSense, a Flutter and EfficientNet crop-disease app covering 39 classes with weather and trend tracking.
+[7 public ML notebooks](https://github.com/Mano865?tab=repositories) · **6 featured studies** · [Contribution history](https://github.com/Mano865#year-list-container)
 
-## Stack
-
-**Languages**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-**ML & data**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Build & tools**<br>
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## On GitHub
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Mano865&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;hide=prs,issues,contribs">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mano865&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;include_all_commits=true&amp;hide=prs,issues,contribs" alt="GitHub stats">
-</picture> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Mano865&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight&amp;langs_count=8">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mano865&amp;layout=compact&amp;hide_border=true&amp;theme=default&amp;langs_count=8" alt="Top languages">
-</picture>
-
-Open to AI/ML internships and collaboration. Reach me at [mahamedsaidmano123@gmail.com](mailto:mahamedsaidmano123@gmail.com) or on [LinkedIn](https://linkedin.com/in/mohamed-elhosiny-54a219322).
+Open to AI and ML internships and collaboration. [Get in touch](mailto:mahamedsaidmano123@gmail.com).
