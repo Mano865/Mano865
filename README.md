@@ -3,28 +3,48 @@
   <img src="assets/banners/banner-light.svg" alt="Mohamed Elhosiny · AI engineering student in Egypt" width="100%">
 </picture>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-123648?style=flat-square)](https://mohamedelhosiny.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-elhosiny-54a219322) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mahamedsaidmano123@gmail.com)
+<p align="center">
+  <a href="https://mohamedelhosiny.vercel.app/"><img height="26" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-123648?style=for-the-badge"></a>
+  <a href="https://linkedin.com/in/mohamed-elhosiny-54a219322"><img height="26" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="mailto:mahamedsaidmano123@gmail.com"><img height="26" alt="Email" src="https://img.shields.io/badge/Email-9C4934?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+</p>
 
-I study AI engineering at New Ismailia National University, with graduation expected in 2027. My main interest is **Arabic NLP and generative AI**. I also work with images and audio, where a good evaluation starts with deciding which patients, speakers or examples the model should never see during training.
+I’m Mohamed, an AI engineering student at **New Ismailia National University** in Egypt, graduating in 2027. I’m especially interested in how language models handle Egyptian Arabic, from everyday phrasing to the different ways people spell the same word.
 
-## Selected work
+## Selected projects
 
-| Language & speech | Vision & classification |
-| :--- | :--- |
-| **[English → Egyptian Arabic](https://github.com/Mano865/english-egyptian-arabic-translation)**<br>Fine-tuning MarianMT on ArzEn sentence pairs and checking how well translations preserve dialect.<br>[Workflow](https://github.com/Mano865/english-egyptian-arabic-translation/tree/main/docs) · [Evaluation](https://github.com/Mano865/english-egyptian-arabic-translation/blob/main/docs/evaluation.md) | **[MRI segmentation](https://github.com/Mano865/brain-tumor-segmentation)**<br>Tracing tumor masks with U-Net and comparing predicted regions with reference masks using Dice and IoU.<br>[Workflow](https://github.com/Mano865/brain-tumor-segmentation/tree/main/docs) · [Evaluation](https://github.com/Mano865/brain-tumor-segmentation/blob/main/docs/evaluation.md) |
-| **[Audio deepfake detection](https://github.com/Mano865/audio-deepfake-detection)**<br>Combining acoustic features, three convolution widths and temporal attention to classify speech.<br>[Workflow](https://github.com/Mano865/audio-deepfake-detection/tree/main/docs) · [Evaluation](https://github.com/Mano865/audio-deepfake-detection/blob/main/docs/evaluation.md) | **[Visual similarity search](https://github.com/Mano865/image-similarity-recommender)**<br>Reusing CNN features to rank the nearest images by cosine similarity.<br>[Workflow](https://github.com/Mano865/image-similarity-recommender/tree/main/docs) · [Evaluation](https://github.com/Mano865/image-similarity-recommender/blob/main/docs/evaluation.md) |
-| **[Arabic question answering](https://github.com/Mano865/arabic-medical-chatbot)**<br>A DEPI Team 4 research prototype that adapts AraBART to Arabic medical questions.<br>[Workflow](https://github.com/Mano865/arabic-medical-chatbot/tree/main/docs) · [Evaluation](https://github.com/Mano865/arabic-medical-chatbot/blob/main/docs/evaluation.md) | **[SMS spam filtering](https://github.com/Mano865/sms-spam-detection-gwo)**<br>Searching LSTM depth and width with Grey Wolf Optimization.<br>[Workflow](https://github.com/Mano865/sms-spam-detection-gwo/tree/main/docs) · [Evaluation](https://github.com/Mano865/sms-spam-detection-gwo/blob/main/docs/evaluation.md) |
+### Arabic language
 
-Also exploring [traffic forecasting with a GRU](https://github.com/Mano865/traffic-forecasting-gru) using windows of 24 observations.
+**[English → Egyptian Arabic](https://github.com/Mano865/english-egyptian-arabic-translation)** · [Workflow](https://github.com/Mano865/english-egyptian-arabic-translation/tree/main/docs) · [Evaluation](https://github.com/Mano865/english-egyptian-arabic-translation/blob/main/docs/evaluation.md)<br>
+I fine-tuned MarianMT on ArzEn sentence pairs to translate English into Egyptian Arabic.
 
-## Tools I use
+**[Arabic question answering](https://github.com/Mano865/arabic-medical-chatbot)** · [Workflow](https://github.com/Mano865/arabic-medical-chatbot/tree/main/docs) · [Evaluation](https://github.com/Mano865/arabic-medical-chatbot/blob/main/docs/evaluation.md)<br>
+Our DEPI team adapted AraBART for a research prototype that answers medical questions in Arabic.
+
+### Computer vision
+
+**[MRI segmentation](https://github.com/Mano865/brain-tumor-segmentation)** · [Workflow](https://github.com/Mano865/brain-tumor-segmentation/tree/main/docs) · [Evaluation](https://github.com/Mano865/brain-tumor-segmentation/blob/main/docs/evaluation.md)<br>
+I trained a U-Net to outline tumors on MRI slices and measured overlap with reference masks using Dice and IoU.
+
+**[Visual similarity search](https://github.com/Mano865/image-similarity-recommender)** · [Workflow](https://github.com/Mano865/image-similarity-recommender/tree/main/docs) · [Evaluation](https://github.com/Mano865/image-similarity-recommender/blob/main/docs/evaluation.md)<br>
+I used features from a CNN classifier to find visually similar images with cosine similarity.
+
+### Audio and text classification
+
+**[Audio deepfake detection](https://github.com/Mano865/audio-deepfake-detection)** · [Workflow](https://github.com/Mano865/audio-deepfake-detection/tree/main/docs) · [Evaluation](https://github.com/Mano865/audio-deepfake-detection/blob/main/docs/evaluation.md)<br>
+I combined acoustic features, temporal attention and bidirectional LSTMs to distinguish real speech from synthetic audio.
+
+**[SMS spam filtering](https://github.com/Mano865/sms-spam-detection-gwo)** · [Workflow](https://github.com/Mano865/sms-spam-detection-gwo/tree/main/docs) · [Evaluation](https://github.com/Mano865/sms-spam-detection-gwo/blob/main/docs/evaluation.md)<br>
+I used Grey Wolf Optimization to choose the number of LSTM layers and the neurons in each layer.
+
+**Time series** · [Forecasting traffic from the previous 24 observations](https://github.com/Mano865/traffic-forecasting-gru)
+
+## Toolkit
 
 **Modeling** · Python, PyTorch, TensorFlow, Hugging Face Transformers<br>
 **Data and evaluation** · pandas, scikit-learn, OpenCV, Librosa<br>
 **Applications** · TypeScript, Next.js, Flutter, Docker
 
-## GitHub activity
+---
 
-[7 public ML notebooks](https://github.com/Mano865?tab=repositories) · **6 featured studies** · [Contribution history](https://github.com/Mano865#year-list-container)
-
-Open to AI and ML internships and collaboration. [Get in touch](mailto:mahamedsaidmano123@gmail.com).
+**Open to AI and ML internships.** [Get in touch](mailto:mahamedsaidmano123@gmail.com) · [7 ML notebooks](https://github.com/Mano865?tab=repositories) · [Contribution history](https://github.com/Mano865#year-list-container)
